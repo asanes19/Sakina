@@ -39,3 +39,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# build output
+build/
+
+# secrets / Apple credentials (never commit)
+.env
+.env.*
+*.cer
+*.certSigningRequest
+*.keystore
